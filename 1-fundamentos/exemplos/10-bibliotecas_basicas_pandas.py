@@ -18,7 +18,6 @@
 
 import pandas as pd
 
-
 my_data_set = {
     "Produto": ["Maçã", "Banana", "Laranja", "Maçã", "Banana", "Laranja"],
     "Quantidade": [10, 15, 12, 8, 10, 18],
@@ -26,8 +25,11 @@ my_data_set = {
 }
 
 df_vendas = pd.DataFrame(my_data_set)
+print("df_vendas")
 print(df_vendas)
+print("df_vendas.count(0, True)")
 print(df_vendas.count(0, True))
+print("df_vendas.head(0)")  # Lista com nomes das colunas
 print(df_vendas.head(0))  # Lista com nomes das colunas
 print(
     df_vendas.head()

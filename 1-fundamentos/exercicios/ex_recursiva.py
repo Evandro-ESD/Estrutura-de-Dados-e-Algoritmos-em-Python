@@ -85,8 +85,9 @@ def fatorial_com_validação_de_entrada(n):
         return fat_atual, soma_total
 
 
+print(f"Calculando Fatorial\n{50*'-'}")
 try:
-    fatorial, soma = fatorial_com_validação_de_entrada(5)
+    fatorial, soma = fatorial_com_validação_de_entrada(1)
     print(f"Fatorial: {fatorial}")
     print(f"Soma dos parciais: {soma}")
 except ValueError as e:
